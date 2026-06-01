@@ -19,10 +19,7 @@ data/train/
 data/val/
 data/test/
 data/*.csv
-models/*.pth
-models/*.joblib
-models/*.png
-models/*.json
+# model files tracked via Git LFS instead
 
 # OS files
 .DS_Store
